@@ -1,3 +1,7 @@
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/ded43923-e226-4743-a162-2fedf8c7c999" />
+
+
+
 concept:
 
 1)permette di pagare persone per garantire un servizio digitale/prodotto
