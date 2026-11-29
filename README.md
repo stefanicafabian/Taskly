@@ -27,23 +27,25 @@ REQUISITI FUNZIONALI
 18. Recensioni e valutazioni: assegnazione di stelle, pubblicazione di recensioni, risposte e segnalazioni.
 19. Dashboard e statistiche: visualizzazione delle vendite, degli ordini, dei click, delle visualizzazioni e del tasso di conversione.
 20. Amministrazione: gestione di utenti, Gig, categorie, ordini, segnalazioni, moderazione, coupon, referral e assistenza.
+    
 REQUISITI NON FUNZIONALI
-21. Prestazioni: il sistema deve garantire tempi di risposta rapidi per le operazioni principali.
-22. Scalabilità: la piattaforma deve supportare la crescita del numero di utenti e servizi.
-23. Disponibilità e affidabilità: il sistema deve essere accessibile e funzionare correttamente, riducendo al minimo le interruzioni.
-24. Sicurezza: il sistema deve proteggere gli account e prevenire accessi non autorizzati.
-25. Privacy: i dati personali devono essere trattati in modo sicuro e nel rispetto della normativa applicabile.
-26. Sicurezza dei pagamenti: le transazioni devono essere protette da frodi e accessi non autorizzati.
-27. Compatibilità: la piattaforma deve funzionare su computer, tablet e smartphone.
-28. Usabilità e accessibilità: l'interfaccia deve essere semplice da utilizzare e accessibile a utenti con esigenze differenti.
-29. Backup e ripristino: il sistema deve effettuare backup periodici e consentire il recupero dei dati.
-30. Integrità dei dati: il sistema deve garantire coerenza, correttezza e consistenza delle informazioni archiviate.
+22. Prestazioni: il sistema deve garantire tempi di risposta rapidi per le operazioni principali.
+23. Scalabilità: la piattaforma deve supportare la crescita del numero di utenti e servizi.
+24. Disponibilità e affidabilità: il sistema deve essere accessibile e funzionare correttamente, riducendo al minimo le interruzioni.
+25. Sicurezza: il sistema deve proteggere gli account e prevenire accessi non autorizzati.
+26. Privacy: i dati personali devono essere trattati in modo sicuro e nel rispetto della normativa applicabile.
+27. Sicurezza dei pagamenti: le transazioni devono essere protette da frodi e accessi non autorizzati.
+28. Compatibilità: la piattaforma deve funzionare su computer, tablet e smartphone.
+29. Usabilità e accessibilità: l'interfaccia deve essere semplice da utilizzare e accessibile a utenti con esigenze differenti.
+30. Backup e ripristino: il sistema deve effettuare backup periodici e consentire il recupero dei dati.
+31. Integrità dei dati: il sistema deve garantire coerenza, correttezza e consistenza delle informazioni archiviate.
+
 REQUISITI DI DOMINIO
-31. Organizzazione dei servizi: ogni Gig deve appartenere a una categoria e, quando previsto, a una sottocategoria.
-32. Pacchetti e prezzi: i venditori possono definire pacchetti Basic, Standard e Premium, extra e tempi di consegna nel rispetto delle regole della piattaforma.
-33. Gestione degli ordini: ogni ordine deve essere associato a un cliente e a un venditore e deve rispettare le condizioni concordate per pagamento e consegna.
-34. Recensioni e reputazione: le recensioni devono essere associate a ordini completati, mentre rating e badge devono seguire criteri prestabiliti.
-35. Regole della piattaforma: annullamenti, rimborsi, dispute, coupon, referral e provvedimenti di moderazione devono rispettare le condizioni definite dalla piattaforma.
+32. Organizzazione dei servizi: ogni Gig deve appartenere a una categoria e, quando previsto, a una sottocategoria.
+33. Pacchetti e prezzi: i venditori possono definire pacchetti Basic, Standard e Premium, extra e tempi di consegna nel rispetto delle regole della piattaforma.
+34. Gestione degli ordini: ogni ordine deve essere associato a un cliente e a un venditore e deve rispettare le condizioni concordate per pagamento e consegna.
+35. Recensioni e reputazione: le recensioni devono essere associate a ordini completati, mentre rating e badge devono seguire criteri prestabiliti.
+36. Regole della piattaforma: annullamenti, rimborsi, dispute, coupon, referral e provvedimenti di moderazione devono rispettare le condizioni definite dalla piattaforma.
 
 --------------------------------------------------------------------------------------------------------------------------------
 
